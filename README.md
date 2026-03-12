@@ -143,8 +143,6 @@ F1 Score: 0.598
 
 Recall: 0.69 
 
-BA882 PPT
-
 Key Model Insights
 
 The model identifies structural patterns in transit delays.
